@@ -38,5 +38,5 @@ This option however will NOT update the CSS file `vue-xxxx/dist/vue-xxxx.css`. T
 
 2. Do not check in `package.json` if you've made the changes mentioned in Option 2B.
 
-3. If you are using option 2B and see the error `Module build failed: TypeError: this.setDynamic is not a function` then remove the node_modules directory _in your vue-xxx package_ directory (not the main project).
+3. If you are using option 2B and see the error `Module build failed: TypeError: this.setDynamic is not a function` then remove the node_modules directory _in your vue-xxx package_ directory (not the main project) and restart your server.
 
