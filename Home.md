@@ -1,4 +1,4 @@
-[Publishing to npm]  
+[[Publishing to npm]]  
 
-[Developing locally]  
+[[Developing locally]]  
 
