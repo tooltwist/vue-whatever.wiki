@@ -16,7 +16,7 @@ For the sake of this documentation, we'll assume your new project will be called
     git init
     git add .
     git commit -m "first commit"
-    git remote add origin https://github.com/tooltwist/vue-whatever.git
+    git remote add origin https://github.com/tooltwist/vue-xxxx.git
     git push -u origin master
     
 #### Step 4 - Define your widgets
